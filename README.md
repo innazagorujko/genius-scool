@@ -1,1 +1,1 @@
-# genius-scool
+# genius-test
